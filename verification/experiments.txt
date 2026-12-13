@@ -1,0 +1,16 @@
+Frozen file SHA-256 cf8feab727a2bcb42f0d2afb5ea24edcf0e64e94471f4ba35baf5a5cdb3c8908
+path None 53 vertices; span edges 0 exits 1 expected 7 certificate 7
+path 0 65 vertices; span edges 0 exits 1 expected 7 certificate 7
+path 1 65 vertices; span edges 1 exits 1 expected 7 certificate 7
+path 2 65 vertices; span edges 2 exits 1 expected 8 certificate 8
+path 4 65 vertices; span edges 4 exits 1 expected 8 certificate 8
+path 6 65 vertices; span edges 6 exits 0 expected 8 certificate 8
+path 441 ordered two-step checks
+fork None 75 vertices; span edges 0 exits 1 expected 9 certificate 9
+fork 1 91 vertices; span edges 1 exits 1 expected 9 certificate 9
+fork 2 91 vertices; span edges 2 exits 3 expected 10 certificate 10
+fork 4 91 vertices; span edges 3 exits 3 expected 10 certificate 10
+fork 5 91 vertices; span edges 4 exits 2 expected 10 certificate 10
+fork 8 91 vertices; span edges 5 exits 2 expected 10 certificate 10
+fork 1296 ordered two-step checks
+PASS finite diagnostics only; no thresholds inferred numerically
